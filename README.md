@@ -139,3 +139,9 @@ World of Warcraft is a trademark of Blizzard Entertainment. This addon is not af
 ### 声明
 
 《魔兽世界》是暴雪娱乐的商标。本插件与暴雪娱乐无关联，也未获其认可或支持。
+
+---
+
+## License / 许可
+
+MIT License — see [LICENSE](LICENSE).
