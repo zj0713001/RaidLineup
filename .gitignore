@@ -1,0 +1,10 @@
+# Local build / test output
+*.zip
+dist/
+_release/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

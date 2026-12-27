@@ -1,0 +1,16 @@
+## Interface: 120007, 120100, 120107
+## Title: RaidLineup
+## Title-zhCN: 团队编排
+## Notes: Five-slot raid roster editor: roles, item level, specialization, and last-boss DPS/HPS. Drag a row to move or swap a player. Type /rlineup.
+## Notes-zhCN: 五格团队编排：职责、装等、专精与上一场 Boss 的 DPS/HPS，拖动即可换位。输入 /rlineup 打开。
+## Author: zj0713001
+## Version: 1.1.0
+## SavedVariables: RaidSpotDB
+## IconTexture: Interface\AddOns\RaidSpot\Media\icon.tga
+## X-Website: https://github.com/zj0713001/RaidLineup
+## Category-zhCN: 团队
+## X-Category: Raid
+
+Locales.lua
+Core.lua
+UI.lua
